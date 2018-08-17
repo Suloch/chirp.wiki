@@ -14,7 +14,5 @@ This tutorial is made for programmers who want to learn Rockstar programming fro
 * Understanding of basic programming terminologies
 * Understanding of basic programming constructs such as loops and if statements
 ***
-# How to Execute Rockstar Programs
-* compile [chirp](https://github.com/Suloch/chirp)
-* use `./chirp path_to_file` to execute
+[Next Page](https://github.com/suloch/chirp/wiki/chirp-Overview)
 ***
