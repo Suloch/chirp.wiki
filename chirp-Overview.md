@@ -6,6 +6,6 @@
 * It is fun.
 
 ***
-[Previous Page](https://github.com/Suloch/chirp/wiki/home)
+[Previous Page](https://github.com/Suloch/chirp/wiki/home) | [Next Page](https://github.com/Suloch/chirp/wiki/Environment-Setup)
 
 ***
