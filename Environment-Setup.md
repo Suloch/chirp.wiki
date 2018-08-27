@@ -1,7 +1,7 @@
 
 ***
 # Installing chirp
-* Download or clone the source from [chip source](https://github.com/Suloch/chirp)
+* Download or clone the source from [chirp source](https://github.com/Suloch/chirp)
 * Change to the src directory of the repository
 * Use `make clean` `make` to compile the source
 * Copy it your local bin folder to execute it from anywhere. `sudo cp ./chirp /usr/local/bin`
