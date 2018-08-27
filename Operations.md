@@ -8,6 +8,5 @@ Syntax:- `Say/Scream/Shout/Whisper Expression`. An expression can be a literal, 
 Example:- `Say "Hello, World!"`, will print hello world to stdout.  
 `Put "sumit" into my name`   
 `Whisper my name`   
-The above code will give the following output.
-
-   
+The above code will give the following output.    
+![](https://github.com/Suloch/chirp/blob/master/screenshots/7.png)
