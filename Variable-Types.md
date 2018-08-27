@@ -26,4 +26,4 @@ Example:- `my name is sumit` will assign my name to the value 5. `my name is sum
 ***
 Note: there is no yet type conversion supported in chirp
 ***
-[Previous Page](https://github.com/Suloch/chirp/wiki/Identifiers) | [Next Page](https://github.com/Suloch/chirp/wiki/Operators)
+[Previous Page](https://github.com/Suloch/chirp/wiki/Identifiers) | [Next Page](https://github.com/Suloch/chirp/wiki/Operations)
